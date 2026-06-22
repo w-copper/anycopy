@@ -11,9 +11,12 @@ A Tampermonkey userscript that adds a small floating button on the right side of
 ## Install
 
 1. Install Tampermonkey in your browser.
-2. Open `anycopy.user.js`.
-3. Copy the script into a new Tampermonkey script.
-4. Save and refresh the target page.
+2. Open the raw userscript URL:
+   <https://raw.githubusercontent.com/w-copper/anycopy/main/anycopy.user.js>
+3. Tampermonkey should detect the script and show an install page.
+4. Click `Install`, then refresh the target page.
+
+If the install page does not open automatically, create a new Tampermonkey script manually and paste the content of `anycopy.user.js`.
 
 ## Usage
 

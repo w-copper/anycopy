@@ -4,6 +4,10 @@
 // @version      1.0.0
 // @description  Floating switch for edit mode and unrestricted copy mode.
 // @author       Codex
+// @homepageURL  https://github.com/w-copper/anycopy
+// @supportURL   https://github.com/w-copper/anycopy/issues
+// @downloadURL  https://raw.githubusercontent.com/w-copper/anycopy/main/anycopy.user.js
+// @updateURL    https://raw.githubusercontent.com/w-copper/anycopy/main/anycopy.user.js
 // @match        http://*/*
 // @match        https://*/*
 // @match        file:///*
